@@ -4,7 +4,7 @@
 
 | Trường | Giá trị |
 | --- | --- |
-| Họ tên và MSSV | Lê Thanh Hà · 2A202603901 (lấy từ tên repo, hãy kiểm tra lại) |
+| Họ tên và MSSV | Lê Thanh Hà · 2A202603901 |
 | Cloud và cách triển khai | AWS · CLI (`./aws/lab.sh deploy v1`) |
 | Tên lab và Region | `day16-2a202603901` · `us-east-1` |
 | Release, provider và model | `v1` · `deepseek` · `deepseek-flash` |
